@@ -9,7 +9,7 @@
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <log4j.version>2.14.1</log4j.version>
+        <log4j.version>2.25.6</log4j.version>
         <commons-text.version>1.9</commons-text.version>
         <snakeyaml.version>1.33</snakeyaml.version>
         <jsoup.version>1.13.1</jsoup.version>
